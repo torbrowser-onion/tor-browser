@@ -1,0 +1,5 @@
+[tor]
+version = "0.4.9.17"
+firefox_esr = "153.8.0"
+noscript = "13.6.39.1984"
+transports = ["obfs4", "snowflake", "webtunnel"]
